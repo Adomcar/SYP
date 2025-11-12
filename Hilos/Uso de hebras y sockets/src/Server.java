@@ -19,7 +19,7 @@ public class Server {
                 // Crear un nuevo hilo para manejar la conexión
                 executor.submit(new ClientHandler(clientSocket));
             }
-        } catch (IOException e) {
+        } catch (IOException e) {   
             e.printStackTrace();
         }
     }
